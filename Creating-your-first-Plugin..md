@@ -3,4 +3,9 @@ On this page you will learn how to create your first plugin. I will only show yo
 ## Installing xLib as a maven library.
 To be able to use xLib you have to install it as a maven library. This can be done with the following maven command:
 
+### Jar File
 `mvn install:install-file -Dfile=<path-to-file>`
+
+### Cloned repository
+`mvn install`
+_You have to execute this command in the folder where you cloned xLib._
