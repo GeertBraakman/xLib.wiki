@@ -12,9 +12,9 @@ _You have to execute this command in the folder where you cloned xLib._
 
 ## Add xLib to your pom
 To be able to use xLib in your plugin you have to add this dependency to your pom
-```<dependency>```
-    ```<groupId>io.github.com.geertbraakman</groupId>```
-    ```<artifactId>xLib</artifactId>```
-    ```<version>${version}</version>```
-    ```<scope>compile</scope>```
-```</dependency>```
+```<dependency>
+    <groupId>io.github.com.geertbraakman</groupId>
+    <artifactId>xLib</artifactId>
+    <version>${version}</version>
+    <scope>compile</scope>
+</dependency>```
