@@ -49,3 +49,6 @@ You also have to add the following build plugins to your pom. This is so xLib wi
     </plugins>
 </build>
 ```
+
+## JavaPlugin class.
+Normally you would extend JavaPlugin if you write a plugin. But with xLib you have to extend APIPlugin. This will give you the option to get all the Handlers that are used.
